@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+eval_budget.jsonl
+.paired_cache.json
+.promote_state.json
+NOTEBOOK.md
+rejected/
+*.egg-info/
+dist/
+build/
+.venv/
